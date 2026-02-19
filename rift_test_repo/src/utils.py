@@ -1,5 +1,5 @@
-import os
+import os  # LINTING: Unused import
 import sys
 
-def get_status():
-    return 'Active'
+def get_version():
+    return "1.0.0"
